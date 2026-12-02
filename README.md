@@ -2,7 +2,7 @@
 
 This repository showcases my Power BI dashboard projects, including completed and future projects. It documents my journey in developing Power BI skills and building interactive dashboards that transform data into meaningful insights to support business decision-making.
 
-## Featured Project
+## Featured Dashboard
 
 Explore my dashboard projects below. Each dashboard link has its own dedicated README.md file within its respective project folder. These provide deeper insights into the project objectives, specific Power BI techniques used, and a closer look at the dashboard build.
 
