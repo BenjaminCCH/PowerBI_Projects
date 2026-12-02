@@ -4,13 +4,18 @@
 
 [**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
 
-
 ## 📌 Introduction
 This project focuses on developing an interactive **Sales and Customer Analytics Dashboard** using Power BI to help business stakeholders monitor sales performance and gain insights into customer metrics.
 
 The dashboard consists of two pages: **Sales Dashboard** and **Customer Dashboard**. It provides an overview of key business metrics, historical trends, product performance, and customer purchasing patterns through interactive visualisations.
 
 Users can explore historical performance by selecting different years, apply product and geographical filters, and interact with charts to examine business performance from different perspectives.
+
+
+### 📥 Dashboard File
+
+You can download the file for the dashboard here: [**Sales & Customer Analytics Dashboard (.pbix)**](./Sales_and_Customer_Analytics_Dashboard.pbix) and open it in **Microsoft Power BI Desktop** to explore the data model, Power Query transformations, DAX measures, and interactive visuals.
+
 
 ## 🛠️ Skills Showcased
 
