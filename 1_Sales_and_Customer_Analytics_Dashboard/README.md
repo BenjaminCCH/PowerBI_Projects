@@ -1,18 +1,18 @@
-# Sales and Customer Analytics Dashboard
+# 📊 Sales and Customer Analytics Dashboard
 
 
 
 [**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
 
 
-## Introduction
+## 📌 Introduction
 This project focuses on developing an interactive **Sales and Customer Analytics Dashboard** using Power BI to help business stakeholders monitor sales performance and gain insights into customer metrics.
 
 The dashboard consists of two pages: **Sales Dashboard** and **Customer Dashboard**. It provides an overview of key business metrics, historical trends, product performance, and customer purchasing patterns through interactive visualisations.
 
 Users can explore historical performance by selecting different years, apply product and geographical filters, and interact with charts to examine business performance from different perspectives.
 
-## Skills Showcased
+## 🛠️ Skills Showcased
 
 - **Advanced Dashboard Design and Layout:** Designed and structured two interactive dashboard pages with a consistent visual theme, organised layouts, clear visual hierarchy, and effective use of spacing and alignment.
 
@@ -37,8 +37,8 @@ Users can explore historical performance by selecting different years, apply pro
 - **Buttons and Bookmarks:** Implemented dashboard navigation buttons and bookmarks to enable seamless navigation between dashboard pages and provide interactive filter panels for a more user-friendly experience.
 
 
-## Dashboard Overview
-### Page 1: Sales Dashboard
+## 📈 Dashboard Overview
+### 💰 Page 1: Sales Dashboard
 
 ![Sales and Customer Analytics Dashboard](images/sales_dashboard.png)
 
@@ -50,7 +50,7 @@ The Sales Dashboard provides an overview of the company's sales performance, all
 - **Product Subcategory Comparison:** Compares sales performance across product subcategories, examining the relationship between sales and profit to identify high-performing and underperforming products.
 - **Weekly Sales & Profit Trends:** Tracks weekly sales and profit performance against their respective average values, highlighting weeks performing above or below average.
 
-### Page 2: Customer Dashboard
+### 👥 Page 2: Customer Dashboard
 
 ![Sales and Customer Analytics Dashboard](images/customer_dashboard.png)
 
@@ -62,7 +62,7 @@ The Customer Dashboard focuses on customer metrics and purchasing behaviour, hel
 - **Customer Distribution by Number of Orders:** Illustrates how customers are distributed based on the number of orders placed, providing insights into purchasing frequency and repeat purchasing behaviour, which may indicate customer engagement and potential loyalty.
 - **Top 10 Customers by Profit:** Identifies the ten most profitable customers, displaying their rankings, most recent order date, sales, profit, and number of orders.
 
-## Conclusion
+## 🎯 Conclusion
 The Sales and Customer Analytics Dashboard brings together key business metrics and interactive visualisations to provide a comprehensive overview of sales performance and customer metrics.
 
 By combining historical comparisons, monthly and weekly trends, product performance analysis, and customer purchasing patterns, the dashboards help stakeholders monitor business performance, understand key trends, and make more informed, data-driven decisions.
