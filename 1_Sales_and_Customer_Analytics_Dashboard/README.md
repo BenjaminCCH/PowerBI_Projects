@@ -14,7 +14,7 @@ Users can explore historical performance by selecting different years, apply pro
 
 ### 📥 Dashboard File
 
-You can download the file for the dashboard here: [**Sales & Customer Analytics Dashboard (.pbix)**](./Sales_and_Customer_Analytics_Dashboard.pbix) and open it in **Microsoft Power BI Desktop** to explore the data model, Power Query transformations, DAX measures, and interactive visuals.
+You can find the dashboard file here: [**Sales & Customer Analytics Dashboard (.pbix)**](./Sales%20%26%20Customer%20Analytics%20Dashboard.pbix). Download and open it in **Microsoft Power BI Desktop** to explore the data model, Power Query transformations, DAX measures and interactive visuals.
 
 
 ## 🛠️ Skills Showcased
