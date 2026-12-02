@@ -8,7 +8,7 @@ Explore my dashboard projects below. Each dashboard link has its own dedicated R
 
 ### Sales and Customer Analytics Dashboard
 
-![Sales and Customer Analytics Dashboard](images/sales_dashboard.png)
+![Sales and Customer Analytics Dashboard](1_Sales_and_Customer_Analytics_Dashboard/images/sales_dashboard.png)
 
 [**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
 
