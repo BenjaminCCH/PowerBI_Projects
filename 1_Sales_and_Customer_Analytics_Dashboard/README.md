@@ -1,5 +1,6 @@
 # 📊 Sales and Customer Analytics Dashboard
 
+![Sales and Customer Analytics Dashboard](gif/animation.gif)
 
 
 [**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
