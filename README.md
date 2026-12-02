@@ -22,4 +22,4 @@ Explore my dashboard projects below. Each dashboard link has its own dedicated R
 - Dynamic Tooltips and Conditional Formatting
 - Buttons and Bookmarks for Page Navigation and Interactive Filter Panels
 
-[**View Full Project Details (README)**](./Sales-and-Customer-Analytics-Dashboard/README.md)
+[**View Full Project Details (README)**](./1_Sales_and_Customer_Analytics_Dashboard/README.md)
