@@ -3,7 +3,7 @@
 ![Sales and Customer Analytics Dashboard](gif/animation.gif)
 
 
-[**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
+### [**View Interactive Dashboard on Power BI Service**](https://app.powerbi.com/view?r=eyJrIjoiYzE3NGE2ZGUtN2RjMi00YTZlLTlhMTgtZWVkYTgwMWZjODVhIiwidCI6IjBmZWQwM2EzLTQwMmQtNDYzMy1hOGNkLThiMzA4ODIyMjUzZSIsImMiOjEwfQ%3D%3D)
 
 ## 📌 Introduction
 This project focuses on developing an interactive **Sales and Customer Analytics Dashboard** using Power BI to help business stakeholders monitor sales performance and gain insights into customer metrics.
