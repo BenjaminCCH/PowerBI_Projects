@@ -13,6 +13,13 @@ The dashboard consists of two pages: **Sales Dashboard** and **Customer Dashboar
 
 Users can explore historical performance by selecting different years, apply product and geographical filters, and interact with charts to examine business performance from different perspectives.
 
+### 🧰 Tools & Techniques
+
+- **Microsoft Power BI Desktop**
+- **Power Query**
+- **DAX (Data Analysis Expressions)**
+- **Star Schema Data Modelling**
+
 
 ### 📥 Dashboard File
 
