@@ -13,17 +13,18 @@ The dashboard consists of two pages: **Sales Dashboard** and **Customer Dashboar
 
 Users can explore historical performance by selecting different years, apply product and geographical filters, and interact with charts to examine business performance from different perspectives.
 
+
+### 📥 Dashboard File
+
+You can find the dashboard file here: [**Sales & Customer Analytics Dashboard (.pbix)**](./Sales%20%26%20Customer%20Analytics%20Dashboard.pbix). Download and open it in **Microsoft Power BI Desktop** to explore the data model, Power Query transformations, DAX measures and interactive visuals.
+
+
 ### 🧰 Tools & Techniques
 
 - **Microsoft Power BI Desktop**
 - **Power Query**
 - **DAX (Data Analysis Expressions)**
 - **Star Schema Data Modelling**
-
-
-### 📥 Dashboard File
-
-You can find the dashboard file here: [**Sales & Customer Analytics Dashboard (.pbix)**](./Sales%20%26%20Customer%20Analytics%20Dashboard.pbix). Download and open it in **Microsoft Power BI Desktop** to explore the data model, Power Query transformations, DAX measures and interactive visuals.
 
 
 ## 🛠️ Skills Showcased
